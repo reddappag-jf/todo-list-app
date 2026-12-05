@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 
-FROM node:22-alpine
+FROM hts2-rg-jenkins-rt-docker.jfrog.io/library/node:22-alpine
 WORKDIR /app
 COPY . .
 RUN npm install --production
